@@ -1,0 +1,4 @@
+method,seed,operating_point,benign_alert_budget,benign_alerts,attack_recall
+stage1_rf,0,FPR=0.0005,224,224,0.9334774255523535
+stage1_rf,0,FPR=0.0010,448,448,0.9661383285302594
+stage1_rf,0,FPR=0.0020,896,896,0.9854106628242075

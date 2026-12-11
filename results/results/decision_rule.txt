@@ -1,0 +1,11 @@
+DECISION RULE (fixed before the reruns)
+  keep 'cascade_tt' only if its mean macro_F1 beats the best alternative by at least 0.01 and by more than 2.0 x the larger seed s.d., at no more benign alerts (FP_count) and no more latency.
+  cascade_tt               seeds=3  macro_F1=0.5910 +/- 0.0168  FP_count=780.0  latency=6.94
+  cascade_tt_noattn        seeds=3  macro_F1=0.6206 +/- 0.0093  FP_count=805.7  latency=7.02
+  cascade_wide_mlp         seeds=3  macro_F1=0.4636 +/- 0.0414  FP_count=1077.0  latency=6.01
+  chen_style               seeds=3  macro_F1=0.5704 +/- 0.0038  FP_count=961.0  latency=2.80
+  best alternative: cascade_tt_noattn
+  gain -0.0296 (needs >= 0.01 and > 0.0336): FAIL
+  FP_count: candidate 780.0 vs 805.7: PASS
+  latency: candidate 6.94 vs 7.02: PASS
+  VERDICT: SWAP to cascade_tt_noattn

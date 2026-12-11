@@ -1,0 +1,15 @@
+{
+  "candidate": "cascade_tt",
+  "alternatives": [
+    "cascade_tt_noattn",
+    "cascade_wide_mlp",
+    "chen_style"
+  ],
+  "metric": "macro_F1",
+  "alert_metric": "FP_count",
+  "min_gain": 0.01,
+  "sd_multiple": 2.0,
+  "min_seeds": 3,
+  "alert_tolerance": 0,
+  "latency_metric": "latency_p95_ms"
+}

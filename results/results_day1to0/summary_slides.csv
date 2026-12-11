@@ -1,0 +1,15 @@
+method,runs,macro_F1,macro_F1_main_classes,attack_recall_pct,false_alarms_per_10k_benign,false_alarm_count
+cascade_tt_noattn,3,0.548 (0.032),0.694 (0.026),93.0 (0.2),9.3 (0.1),1106 (8)
+cascade_tt_noattn_calibrated,3,0.577 (0.017),0.703 (0.015),91.0 (0.7),8.5 (0.2),1014 (24)
+single_stage_boost,3,0.649 (0.000),0.776 (0.001),93.0 (0.1),6.5 (0.4),775 (46)
+single_stage_boost_calibrated,3,0.649 (0.000),0.776 (0.001),93.0 (0.1),6.5 (0.4),775 (46)
+single_stage_mlp,3,0.485 (0.011),0.665 (0.011),90.6 (0.9),7.3 (0.5),867 (58)
+single_stage_rf,3,0.671 (0.002),0.794 (0.001),93.0 (0.1),5.7 (0.1),686 (8)
+single_stage_rf_calibrated,3,0.671 (0.002),0.794 (0.001),93.0 (0.1),5.7 (0.1),686 (8)
+stage1_rf,1,,,98.5,12.5,1489
+suricata_configured_home_net_all_alerts,1,,,11.4,43.6,5212
+suricata_configured_home_net_attack_style_rules_only,1,,,6.6,0.1,16
+suricata_configured_home_net_excl_suricata_engine_events,1,,,6.7,0.1,16
+suricata_default_home_net_all_alerts,1,,,5.4,65.1,7785
+suricata_default_home_net_attack_style_rules_only,1,,,0.2,0.0,0
+suricata_default_home_net_excl_suricata_engine_events,1,,,0.2,21.7,2589

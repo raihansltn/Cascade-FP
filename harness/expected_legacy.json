@@ -1,0 +1,30 @@
+{
+  "_comment": "Numbers from the runs already on slides. Rates come from 4-decimal tables, so rates use tol 1e-4 and counts are exact. 'full' = the whole old test set; 'common' = the 464,995 bridge-matched flows (needs the Suricata files from 02).",
+  "tolerance": 0.0001,
+  "checks": [
+    {"view": "full", "method": "single_stage_mlp", "metric": "macro_F1", "value": 0.4772},
+    {"view": "full", "method": "single_stage_mlp", "metric": "attack_recall", "value": 0.9362},
+    {"view": "full", "method": "single_stage_mlp", "metric": "FP_count", "value": 911, "tol": 0},
+    {"view": "full", "method": "cascade_tt", "metric": "macro_F1", "value": 0.6032},
+    {"view": "full", "method": "cascade_tt", "metric": "attack_recall", "value": 0.9595},
+    {"view": "full", "method": "cascade_tt", "metric": "FP_count", "value": 765, "tol": 0},
+    {"view": "full", "method": "cascade_tt", "metric": "attacks_lost_stage1", "value": 262, "tol": 0},
+    {"view": "full", "method": "cascade_tt", "metric": "attacks_lost_stage2", "value": 508, "tol": 0},
+    {"view": "full", "method": "cascade_calibrated", "metric": "macro_F1", "value": 0.6279},
+    {"view": "full", "method": "cascade_calibrated", "metric": "FP_count", "value": 677, "tol": 0},
+    {"view": "full", "method": "cascade_calibrated", "metric": "attacks_lost_stage2", "value": 644, "tol": 0},
+    {"view": "full", "method": "cascade_small_mlp", "metric": "macro_F1", "value": 0.4640},
+    {"view": "full", "method": "cascade_small_mlp", "metric": "FP_count", "value": 1065, "tol": 0},
+    {"view": "full", "method": "stage1_rf", "metric": "attack_recall", "value": 0.9862},
+    {"view": "full", "method": "stage1_rf", "metric": "FP_count", "value": 1182, "tol": 0},
+    {"view": "common", "method": "single_stage_mlp", "metric": "n_flows", "value": 464995, "tol": 0},
+    {"view": "common", "method": "single_stage_mlp", "metric": "attack_recall", "value": 0.9281},
+    {"view": "common", "method": "single_stage_mlp", "metric": "FP_count", "value": 625, "tol": 0},
+    {"view": "common", "method": "cascade_tt", "metric": "attack_recall", "value": 0.9538},
+    {"view": "common", "method": "cascade_tt", "metric": "FP_count", "value": 476, "tol": 0},
+    {"view": "common", "method": "cascade_calibrated", "metric": "attack_recall", "value": 0.9456},
+    {"view": "common", "method": "cascade_calibrated", "metric": "FP_count", "value": 406, "tol": 0},
+    {"view": "common", "method": "suricata_configured_home_net_attack_style_rules_only", "metric": "attack_recall", "value": 0.0656},
+    {"view": "common", "method": "suricata_configured_home_net_attack_style_rules_only", "metric": "FP_count", "value": 31, "tol": 0}
+  ]
+}

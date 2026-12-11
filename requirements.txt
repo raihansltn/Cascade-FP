@@ -1,0 +1,11 @@
+# Python 3.11. For exact pins of every package, run on the server:
+#   pip list --format=freeze > requirements.txt
+torch==2.5.1          # CUDA 12.1 build used for training; the CPU build is enough for inference and timing
+scikit-learn==1.9.1
+numpy==2.4.6
+pandas
+joblib
+threadpoolctl
+ipykernel
+# Do NOT install xgboost. The notebooks switch to it automatically when it is present, and every
+# reported boosted-tree result used scikit-learn's HistGradientBoostingClassifier.

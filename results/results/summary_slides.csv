@@ -1,0 +1,23 @@
+method,runs,macro_F1,attack_recall_pct,false_alarms_per_10k_benign,false_alarm_count,flows_per_second,p95_latency_ms
+cascade_calibrated,3,0.636 (0.006),93.8 (0.6),14.0 (1.6),643 (75),,
+cascade_small_mlp,3,0.469 (0.021),96.9 (0.4),25.9 (2.1),1188 (94),"982,061",5.93
+cascade_tt,3,0.591 (0.017),95.3 (0.1),17.0 (0.8),780 (35),"317,890",6.94
+cascade_tt_noattn,3,0.621 (0.009),95.8 (0.1),17.6 (0.4),806 (18),"612,739",7.02
+cascade_tt_noattn_tuned,3,0.621 (0.009),95.8 (0.1),17.6 (0.4),806 (18),,
+cascade_tt_noattn_tuned_calibrated,3,0.632 (0.013),95.1 (0.6),15.6 (1.6),715 (75),,
+cascade_wide_mlp,3,0.464 (0.041),96.9 (0.5),23.5 (1.9),1077 (88),"634,214",6.01
+chen_style,3,0.570 (0.004),97.9 (0.3),20.9 (3.1),961 (143),"745,037",2.80
+single_stage_boost,3,0.633 (0.006),95.5 (0.3),16.8 (0.2),771 (11),"53,893",16.74
+single_stage_boost_calibrated,3,0.634 (0.009),95.3 (0.4),16.5 (0.1),759 (4),,
+single_stage_mlp,3,0.457 (0.004),93.7 (1.6),22.3 (3.4),1025 (156),"3,169,618",0.25
+single_stage_rf,3,0.665 (0.003),96.2 (0.0),14.5 (0.1),666 (3),"1,013,160",5.61
+single_stage_rf_calibrated,3,0.693 (0.004),95.0 (0.3),11.7 (0.2),538 (10),,
+single_stage_rf_untuned,3,0.635 (0.002),95.8 (0.1),16.1 (0.1),739 (6),,
+single_stage_rf_untuned_calibrated,3,0.668 (0.002),94.8 (0.2),12.6 (0.2),578 (10),,
+stage1_rf,1,,99.1,29.9,1373,"1,813,285",5.38
+suricata_configured_home_net_all_alerts,1,,8.9,39.9,1791,,
+suricata_configured_home_net_attack_style_rules_only,1,,6.9,0.7,32,,
+suricata_configured_home_net_excl_suricata_engine_events,1,,7.0,0.8,34,,
+suricata_default_home_net_all_alerts,1,,2.9,67.2,3013,,
+suricata_default_home_net_attack_style_rules_only,1,,0.3,0.0,0,,
+suricata_default_home_net_excl_suricata_engine_events,1,,0.4,24.9,1116,,
